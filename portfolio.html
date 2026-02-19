@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Kish Yoki Libres</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #444;
+            background-color: #f4f4f9;
+        }
+
+        header {
+            color: #2a2a2a;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #fafafa;
+            backdrop-filter: blur(5px);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #555;
+            font-weight: bold;
+            padding: 10px 15px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+            color: #6fa3f7;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        section {
+            background: #ffffff;
+            margin-bottom: 20px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-3px);
+        }
+
+        h2 {
+            color: #333; 
+            margin-bottom: 5px;
+        }
+
+        .projects li {
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: #3f4f70;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #7a8ab6;
+        }
+
+        button::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300%;
+            height: 300%;
+            background-color: rgba(255, 255, 255, 0.3);
+            transition: width 0.4s, height 0.4s, top 0.4s, left 0.4s;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        button:hover::before {
+            width: 0;
+            height: 0;
+            top: 50%;
+            left: 50%;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about-img {
+            width: 150px;
+            height: 150px; 
+            border-radius: 50%;
+            object-fit: cover; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: #6fa3f7;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #4f8be5;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        .contact-info a {
+            color: #555; 
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #f1f1f1; 
+            color: #444; 
+            text-align: center;
+            padding: 10px;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kish Yoki Libres</h1>
+        <p>Welcome to my portfolio!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+ <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <img src="c:\Users\Student\Documents\Libres\portfolio\cute-black-aesthetic-profile-picture.webp" alt="Kish Yoki Libres" class="about-img">
+        <p>Hello! I'm Kish Yoki Libres, a web developer with experience in creating dynamic and responsive websites. I enjoy working on projects that challenge my skills and allow me to learn new technologies.</p>
+    </div>
+</section>
+
+
+    <section id="home">
+        <h2>Home</h2>
+        <ul>
+            <li>Basic HTML, CSS, JavaScript</li>
+            <li>Creative Design</li>
+            <li>Team Collaboration</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <div class="container">
+        <section id="projects">
+            <h2>My Projects</h2>
+            <ul class="projects">
+                <li><strong>Project A:</strong> A web application for managing tasks.</li>
+                <li><strong>Project B:</strong> A mobile app for tracking fitness goals.</li>
+                <li><strong>Project C:</strong> An open-source library for data visualization.</li>
+            </ul>
+            <button>View More</button>
+        </section>
+
+        <section class="contact-info" id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: <a #="mailto:kishyokilibres@gmail.com">kishyokilibres@gmail.com</a></p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Facebook / Instagram: <a #="https://www.facebook.com/kishyokilibres">kishyokilibres</a></p>
+            <button>Send Message</button>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kish Yoki Libres. All rights reserved.</p>
+    </footer>
+</body>
+</html>
